@@ -8,12 +8,54 @@
 <body>
 
 
+
+
 <?php
 
-for i 
+$li = 1;
+
+
+
+
+
+$totalLines = 8;
+
+$pattern = [1, 2, 1, 2, 3, 2, 3, 4];
+
+while ($li <= $totalLines) {
+    
+
+$starsToPrint = $pattern[$li - 1];
+    
+    
+    $count = 0;
+    
+    while ($count < $starsToPrint) {
+        
+    
+    echo "*";
+
+
+        $count++;
+    }
+    
+    echo "<br>"; 
+
+
+    $li++;
+
+
+
+
+    }
 
 
 ?>
+
+
+
+
+
     
 </body>
 </html>
